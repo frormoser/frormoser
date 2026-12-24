@@ -19,15 +19,20 @@ how I'll find out if it fails and how I'll roll it back.
 
 ## Personal labs
 
-**[GitHub Profile Metrics](https://github.com/frormoser/Github-Profile-Metrics-Devops-CI-CD-Platform)**
+**[Test environments that sleep at night](https://github.com/frormoser/terraform-aws-office-hours)**
+([calculator](https://frormoser.github.io/terraform-aws-office-hours/)):
+a Terraform module that switches off ECS, EC2 and RDS outside working hours. A week
+has 168 hours, and a team that works from 8 to 20 needs 60.
+
+**[What was tested is what goes live](https://github.com/frormoser/Github-Profile-Metrics-Devops-CI-CD-Platform)**
 ([demo](https://github-profile-metrics-devops.netlify.app/)):
 one container image, built once, tested in dev, QA and staging, and approved by a
 person before production. GitHub Actions, Docker, Python.
 
-**[AWS EC2 without public SSH](https://github.com/frormoser/aws-infra-terraform-ansible)**
+**[A server without an SSH port](https://github.com/frormoser/aws-infra-terraform-ansible)**
 ([demo](https://aws-infra-terraform-ansible.netlify.app/)):
-a server with port 22 closed, and checks that keep it closed on every push.
-Terraform, Ansible, AWS Systems Manager.
+port 22 is closed, and every push checks that it stays closed. Terraform, Ansible,
+AWS Systems Manager.
 
 ## What I work with
 
